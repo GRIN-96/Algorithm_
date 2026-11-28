@@ -1,0 +1,26 @@
+# algorithm
+
+프로그래머스 풀이 기록 (Java)
+
+## 구조
+
+```
+src/programmers/
+└── lv0/
+    └── p120803/          # p + 문제 번호 (URL 마지막 숫자)
+        ├── Solution.java # 제출 코드 + 로컬 테스트용 main
+        └── README.md     # 문제 링크, 접근법, 막힌 점
+```
+
+## 새 문제 추가
+
+1. `src/programmers/lv{레벨}/p{문제번호}/` 폴더 생성
+2. `Solution.java` 첫 줄에 `package programmers.lv0.p{문제번호};`
+3. 제출할 땐 `package` 줄과 `main`은 빼고 `class Solution`만 복붙
+4. 커밋 메시지: `[Lv.0] 두 수의 차 (120803)`
+
+## 풀이 목록
+
+| 레벨 | 번호 | 문제 | 날짜 |
+| --- | --- | --- | --- |
+| Lv.0 | 120803 | [두 수의 차](src/programmers/lv0/p120803) | 2026-11-29 |
