@@ -12,6 +12,14 @@ src/programmers/
         └── README.md     # 문제 링크, 접근법, 막힌 점
 ```
 
+## 실행
+
+JDK 11+ 단일 파일 실행 (컴파일 불필요, 레포 루트에서):
+
+```
+java src/programmers/lv0/p120803/Solution.java
+```
+
 ## 새 문제 추가
 
 1. `src/programmers/lv{레벨}/p{문제번호}/` 폴더 생성
