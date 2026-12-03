@@ -1,8 +1,8 @@
 # 두 수의 곱 구하기 (Lv.0)
 
 - 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120804
-- 날짜: 2026-12-03
-- 결과:
+- 날짜: 2026-12-04
+- 결과: 제출
 
 ## 문제
 

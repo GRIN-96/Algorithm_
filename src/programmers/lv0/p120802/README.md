@@ -2,7 +2,7 @@
 
 - 링크: https://school.programmers.co.kr/learn/courses/30/lessons/120802
 - 날짜: 2026-12-01
-- 결과:
+- 결과: 제출
 
 ## 문제
 

@@ -32,3 +32,5 @@ java src/programmers/lv0/p120803/Solution.java
 | 레벨 | 번호 | 문제 | 날짜 |
 | --- | --- | --- | --- |
 | Lv.0 | 120803 | [두 수의 차](src/programmers/lv0/p120803) | 2026-11-29 |
+| Lv.0 | 120802 | [두 수의 합](src/programmers/lv0/p120802) | 2026-12-01 |
+| Lv.0 | 120804 | [두 수의 곱 구하기](src/programmers/lv0/p120804) | 2026-12-04 |
