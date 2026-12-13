@@ -35,3 +35,4 @@ java src/programmers/lv0/p120803/Solution.java
 | Lv.0 | 120802 | [두 수의 합](src/programmers/lv0/p120802) | 2026-12-01 |
 | Lv.0 | 120804 | [두 수의 곱 구하기](src/programmers/lv0/p120804) | 2026-12-04 |
 | Lv.0 | 120805 | [몫 구하기](src/programmers/lv0/p120805) | 2026-12-08 |
+| Lv.0 | 120806 | [두 수의 나눗셈](src/programmers/lv0/p120806) | 2026-12-10 |
